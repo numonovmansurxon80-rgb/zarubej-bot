@@ -2,7 +2,7 @@ import telebot, os, subprocess, time
 from telebot.types import InlineKeyboardMarkup as M
 from telebot.types import InlineKeyboardButton as B
 TOKEN = os.getenv("TOKEN")
-bot = telebot.TeleBot(TOKEN, timeout=120)
+bot = telebot.TeleBot(TOKEN)
 L = {}
 MODE = {}
 def txt(lang):
